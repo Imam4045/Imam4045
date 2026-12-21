@@ -14,6 +14,21 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Remove contributions, stars and forks row
+        run: |
+          python3 - <<'PY'
+          import glob
+          import xml.etree.ElementTree as ET
+          ET.register_namespace('', 'http://www.w3.org/2000/svg')
+          ns = '{http://www.w3.org/2000/svg}'
+          for path in glob.glob('profile-3d-contrib/*.svg'):
+              tree = ET.parse(path)
+              for group in tree.getroot().findall(ns + 'g'):
+                  if any(t.text == 'contributions' for t in group.findall(ns + 'text')):
+                      for child in list(group)[:-1]:  # last item is the date range
+                          group.remove(child)
+              tree.write(path, encoding='unicode')
+          PY
       - name: Commit and push
         run: |
           git config user.name github-actions
