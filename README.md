@@ -86,3 +86,24 @@
 <p align="center">
 <img src="https://streak-stats.demolab.com/?user=Imam4045&theme=tokyonight&hide_border=false" alt="GitHub Streak" width="400" />
 </p>
+
+---
+
+### 🌆 3D Contributions
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
+</p>
+
+---
+
+### 🐍 Watch the snake eat my contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Imam4045/Imam4045/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Imam4045/Imam4045/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
+  </picture>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:a83268&height=130&section=footer" alt="" width="100%" />
