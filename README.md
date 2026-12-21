@@ -92,18 +92,9 @@
 ### 🌃 My Code City
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" width="100%" />
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
 </p>
 
 ---
-
-### ⚡ Neon Trail
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Imam4045/Imam4045/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Imam4045/Imam4045/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
-  </picture>
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c8ff,50:8b5cf6,100:ff4fa3&height=4&section=footer" alt="" width="100%" />
