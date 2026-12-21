@@ -95,6 +95,4 @@
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
 </p>
 
----
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c8ff,50:8b5cf6,100:ff4fa3&height=4&section=footer" alt="" width="100%" />
